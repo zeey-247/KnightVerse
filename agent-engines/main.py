@@ -401,6 +401,8 @@ async def run_demonstration():
 
 if __name__ == "__main__":
     import sys
+import utils.transport
+import utils.session
     if len(sys.argv) > 1 and sys.argv[1] == "--demo":
         asyncio.run(run_demonstration())
     else:
