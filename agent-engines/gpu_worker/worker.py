@@ -16,6 +16,8 @@ from gpu_worker.uci_bridge import AsyncUciBridge
 from gpu_worker.opening_book import OpeningBook
 
 
+import utils.transport
+import utils.session
 class GPUAnalysisWorker:
     """Single GPU analysis worker wrapping a UCI engine process."""
 
